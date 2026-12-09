@@ -1,7 +1,7 @@
 # Sprint-2---Intellyway-
 Projeto de Teste
 
-Este repositório foi criado com o objetivo de testar funcionalidades do GitHub e praticar a documentação de projetos utilizando Markdown.
+# Este repositório foi criado com o objetivo de testar funcionalidades do GitHub e praticar a documentação de projetos utilizando Markdown.
 
 Objetivo
 
